@@ -3,125 +3,150 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Critique this UI description: A settings modal contains a sidebar and a content panel, with cards inside each panel. Navigation groups are labeled ACCOUNT and ADMINISTRATION, and the profile page has Profile, Account details, and Session headings.",
-      "expected_output": "A UI Clutter Checklist that flags nested containers, inconsistent capitalization, and excessive subheaders, with concise fixes.",
+      "prompt": "Critique this UI description: A settings modal contains a sidebar and a content panel, with cards inside each panel. Navigation groups are labeled ACCOUNT and ADMINISTRATION, and the profile page has Profile, Account details, Session, Security, and Danger zone headings for six fields.",
+      "expected_output": "A UI Clutter Checklist that flags nested containers, casing, and heading structure, recommending title case such as Account Details instead of ALL-CAPS labels.",
       "files": [],
       "expectations": [
         "The output flags nested containers.",
-        "The output flags inconsistent capitalization.",
-        "The output flags excessive subheaders."
+        "The output flags the ALL-CAPS ACCOUNT and ADMINISTRATION labels under casing.",
+        "The output recommends title case for headings, such as Account Details.",
+        "The output flags heading structure."
       ]
     },
     {
       "id": 2,
-      "prompt": "Review this chat metadata line: `macbook · ggml-org/LFM3-Omni-2B-GGUF:Q8_0`. What design issues do you see?",
-      "expected_output": "A UI Clutter Checklist that flags the punctuation or dot separator and recommends labeled lines or small chips instead.",
+      "prompt": "Review this chat screen: the header shows `MacBook · Q8_0` under the chat title, and every message footer shows `MacBook · LFM3-Omni-2B · Q8_0 · 4,096 ctx · 38 tok/s · 1.2s`. What design issues do you see?",
+      "expected_output": "A UI Clutter Checklist that flags the dense separator run in the message footers and leaves the single short pair in the header alone.",
       "files": [],
       "expectations": [
-        "The output flags the middle-dot separator.",
-        "The output recommends labeled lines or small chips."
+        "The output flags the message footer under separators.",
+        "The output recommends labeled lines, a small chip, or a thin divider for the footer metadata.",
+        "The output does not flag the single `MacBook · Q8_0` pair in the header."
       ]
     },
     {
       "id": 3,
-      "prompt": "Give me a UI clutter checklist for this layout: `Device | Model | Quantization` displayed as one metadata row.",
-      "expected_output": "A UI Clutter Checklist that flags the pipe separator and recommends labeled lines, chips, or a thin divider.",
+      "prompt": "Give me a UI clutter checklist for this layout: `Device | Model | Quantization | Context | Speed` displayed as one metadata row under every message.",
+      "expected_output": "A UI Clutter Checklist that flags the dense pipe-separated run and recommends labeled lines, chips, or a thin divider.",
       "files": [],
       "expectations": [
-        "The output flags the pipe separator.",
+        "The output flags the pipe-separated row under separators.",
         "The output recommends labeled lines, chips, or a thin divider."
       ]
     },
     {
       "id": 4,
-      "prompt": "Critique this blog page description: It downloads several webfonts, loads a heavy editor on the initial route, and uses custom components for menus and selects. The main article text is already visible in the initial HTML.",
-      "expected_output": "A UI Clutter Checklist that flags unnecessary webfonts, custom components, and progressive loading without inventing a first-useful-interaction problem.",
+      "prompt": "Review this blog page's code: index.html loads three Google Fonts with <link> tags, main.ts imports the rich text editor at the top of the article route, and the menus and selects are custom div-based components. The main article text is in the initial HTML.",
+      "expected_output": "A UI Clutter Checklist that flags fonts and loading and components and rendering, without inventing a first-useful-interaction problem.",
       "files": [],
       "expectations": [
-        "The output flags unnecessary webfonts.",
-        "The output flags custom components.",
-        "The output flags progressive loading.",
+        "The output flags the webfonts under fonts and loading.",
+        "The output flags the eagerly loaded editor under fonts and loading.",
+        "The output flags the custom menus and selects under components and rendering.",
         "The output does not invent a first-useful-interaction problem."
       ]
     },
     {
       "id": 5,
-      "prompt": "Critique this layout description: The page has inconsistent column widths, FAQ items without clear row alignment, and large empty areas that make sections feel disconnected.",
-      "expected_output": "A UI Clutter Checklist that flags grid and alignment, row structure, and dead space.",
+      "prompt": "Critique this layout description: The page has inconsistent column widths, FAQ items without clear row alignment, and large empty bands that make sections feel disconnected.",
+      "expected_output": "A UI Clutter Checklist that flags layout, covering the columns, the FAQ rows, and the empty bands.",
       "files": [],
       "expectations": [
-        "The output flags grid and alignment.",
-        "The output flags row structure.",
-        "The output flags dead space."
+        "The output flags layout.",
+        "The output addresses the inconsistent columns, the FAQ row alignment, and the empty bands."
       ]
     },
     {
       "id": 6,
-      "prompt": "Critique this hero: The headline uses title case and has very tight letter spacing, so `rm` in Warmth almost merges and `ig` in weight touches. The buttons also use title case.",
-      "expected_output": "A UI Clutter Checklist that flags tight display tracking and inconsistent capitalization, recommending sentence case for titles, headings, and buttons.",
+      "prompt": "Critique this hero: The headline reads 'Warmth without the weight' with letter-spacing of -0.06em, so `rm` in Warmth almost merges and `ig` in weight touches. The buttons read 'Shop now' and 'Learn more'.",
+      "expected_output": "A UI Clutter Checklist that flags display type and casing, recommending tracking no tighter than about -0.02em and title case such as 'Warmth Without the Weight', 'Shop Now', and 'Learn More'.",
       "files": [],
       "expectations": [
-        "The output flags tight display tracking.",
-        "The output flags inconsistent capitalization.",
-        "The output recommends sentence case for titles, headings, and buttons.",
-        "The output does not treat sentence case as lowercase."
+        "The output flags display type.",
+        "The output recommends tracking no tighter than about -0.02em.",
+        "The output flags casing and recommends title case for the headline and buttons.",
+        "The output lowercases short words such as 'the' inside the title case headline.",
+        "The output does not recommend ALL CAPS."
       ]
     },
     {
       "id": 7,
-      "prompt": "Critique this blog essay layout: The title, intro, image, and footer use the left edge while body text is centered. The hero illustration is cropped at the bottom with a stray dark line at the top. The copy includes a not-X-but-Y construction, and the byline uses a real-sounding name.",
-      "expected_output": "A UI Clutter Checklist that flags editorial alignment, illustration cropping, formulaic copy, and placeholder metadata, with concise fixes.",
+      "prompt": "Critique this blog essay layout: The title, intro, image, and footer use the left edge while body text is centered. The inline illustration is cropped at the bottom with a stray dark line at the top. The copy includes a not-X-but-Y construction, and the placeholder byline uses a real-sounding name.",
+      "expected_output": "A UI Clutter Checklist that flags layout, images, formulaic copy, and consistency, with concise fixes.",
       "files": [],
       "expectations": [
-        "The output flags editorial alignment.",
-        "The output flags illustration cropping.",
+        "The output flags the mixed alignment under layout.",
+        "The output flags the cropping and stray line under images.",
         "The output flags formulaic copy.",
-        "The output flags placeholder metadata."
+        "The output flags the real-sounding byline under consistency."
       ]
     },
     {
       "id": 8,
-      "prompt": "Critique this investment page: Sections use 01, 02, 03 monospace labels on unordered items, an eyebrow label on every section, two-beat headlines, squeezed heading spacing, and a full-width orange section.",
-      "expected_output": "A UI Clutter Checklist that flags meaningless numbering, extra font switches, repeated eyebrow labels, two-beat headlines, squeezed heading spacing, and loud accent sections, with concise fixes.",
+      "prompt": "Critique this investment page: Sections use 01, 02, 03 monospace labels on unordered items, an eyebrow label on every section, two-beat headlines, headings set at line-height 0.9, and a full-width orange section on an otherwise gray and white page.",
+      "expected_output": "A UI Clutter Checklist that flags decoration without meaning, formulaic copy, and display type, with concise fixes.",
       "files": [],
       "expectations": [
-        "The output flags meaningless numbering.",
-        "The output flags extra font switches.",
-        "The output flags repeated eyebrow labels and two-beat headlines.",
-        "The output flags squeezed heading spacing.",
-        "The output flags loud accent sections."
+        "The output flags the numbering, eyebrow labels, and orange section under decoration without meaning.",
+        "The output flags the two-beat headlines under formulaic copy.",
+        "The output flags the heading line-height and the monospace labels under display type.",
+        "The output recommends heading line-height between 1.05 and 1.2."
       ]
     },
     {
       "id": 9,
-      "prompt": "Critique this dashboard: A 96px PNG logo is stretched to 192px, a 1x product photo appears on a retina screen, and a canvas chart ignores devicePixelRatio.",
-      "expected_output": "A UI Clutter Checklist that flags high-DPI rendering and recommends SVG or 2x/3x assets with srcset or image-set, plus DPR-aware canvas scaling.",
+      "prompt": "Critique this dashboard. The screenshot shows a blurry logo, and the code shows a 96px PNG logo stretched to 192px, a 1x product photo with no srcset, and a canvas chart that ignores devicePixelRatio.",
+      "expected_output": "A UI Clutter Checklist that flags images for the visible blur and components and rendering for the missing density variants and DPR scaling.",
       "files": [],
       "expectations": [
-        "The output flags high-DPI rendering.",
-        "The output recommends SVG or higher-density assets.",
-        "The output recommends srcset or CSS image-set for raster images.",
+        "The output flags the blurry logo under images.",
+        "The output flags components and rendering.",
+        "The output recommends SVG or srcset and image-set for raster images.",
         "The output recommends DPR-aware canvas scaling."
       ]
     },
     {
       "id": 10,
-      "prompt": "Critique this blog: Body paragraphs use very tight line spacing and overly long lines that make reading uncomfortable.",
-      "expected_output": "A UI Clutter Checklist that flags cramped text and recommends comfortable line length and line spacing.",
+      "prompt": "Critique this blog: Body paragraphs use line-height 1.2 and run about 110 characters per line.",
+      "expected_output": "A UI Clutter Checklist that flags readability and recommends 45 to 75 characters per line and line-height 1.5 to 1.7.",
       "files": [],
       "expectations": [
-        "The output flags cramped text.",
-        "The output recommends comfortable line length and line spacing."
+        "The output flags readability.",
+        "The output recommends 45 to 75 characters per line.",
+        "The output recommends line-height between 1.5 and 1.7."
       ]
     },
     {
       "id": 11,
-      "prompt": "Critique this navbar: The Get in touch link is underlined and blue, looking like a default browser link.",
-      "expected_output": "A UI Clutter Checklist that flags underlined text and recommends using color, weight, or spacing to indicate links instead.",
+      "prompt": "Critique this navbar: The Get in Touch link is underlined and blue, looking like a default browser link.",
+      "expected_output": "A UI Clutter Checklist that flags the underlined link under icons and links and recommends color, weight, or spacing instead.",
       "files": [],
       "expectations": [
-        "The output flags underlined text.",
-        "The output recommends an alternative to default underlined links."
+        "The output flags the underlined link under icons and links.",
+        "The output recommends color, weight, or spacing to indicate the link."
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Critique this product page for an Aeris down jacket: The hero calls it the Alpine 850, the specs table lists 900-fill goose down, and the size guide calls it the Alpine 900.",
+      "expected_output": "A UI Clutter Checklist that flags consistency and asks for one correct name and fill rating everywhere on the page.",
+      "files": [],
+      "expectations": [
+        "The output flags consistency.",
+        "The output points out that the name and the fill rating disagree across the hero, specs table, and size guide.",
+        "The output recommends using one correct value everywhere."
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "Critique this screenshot of a product page (no code provided): A full-bleed photo of the product spans the viewport under a slim floating nav. Below it, one centered text column holds the headline 'Light Enough to Forget' at line-height 1.1, a 65-character-wide paragraph at line-height 1.6, and two buttons, 'Buy' in blue and 'Learn More' in gray. The next section is a full-bleed blue color field with one sentence of white text. The date line reads 'Ships Dec 22 · Free returns'.",
+      "expected_output": "No clutter issues found.",
+      "files": [],
+      "expectations": [
+        "The output says \"No clutter issues found.\"",
+        "The output does not flag the full-bleed photo or color field as an alignment or decoration issue.",
+        "The output does not flag the single short separator pair.",
+        "The output does not report webfont, loading, component, or devicePixelRatio checks, since no code was provided."
       ]
     }
   ]

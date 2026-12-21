@@ -1,13 +1,12 @@
-# Observed UI and formatting patterns
+# Apple-like patterns
 
-## UI patterns
+Options to reach for when they fit the content. None is required, and none overrides the checklist in `SKILL.md`.
 
-- Persistent floating product navigation across normal and Explore states.
-- Split Explore layout with left-side feature pills and a right-side product visual.
-- Compact controls: plus-icon pills for collapsed features, one rounded info card for expanded content, and circular close and scroll chevrons.
-
-## Formatting patterns
-
-- Two-tone headlines with dark product facts followed by a gray marketing phrase.
-- Emphasized body copy with gray paragraph text and bold dark emphasis phrases.
-- Centered single-column text with generous margins and minimal UI chrome.
+- Persistent floating navigation: a slim bar that stays in reach as the page scrolls.
+- Centered single-column text with generous margins and minimal chrome.
+- Full-bleed product photography or a full-bleed color field between text sections.
+- A split section: a short text column beside one large product image.
+- One headline per section in a single color, with a short supporting paragraph under it.
+- Bold emphasis on one key phrase inside body copy, once or twice per section.
+- Circular icon buttons for close, scroll, and carousel controls, with chevrons that point where they go.
+- Short title case buttons such as `Buy` and `Learn More`, with only the primary one in the accent color.
