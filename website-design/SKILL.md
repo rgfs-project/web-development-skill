@@ -26,27 +26,11 @@ Use this skill to turn a written brief into a website from scratch. Support sing
 - Use CSS for styling and standard, established libraries for routing, accessible components, and data fetching when needed.
 - Do not add a framework or library without a project need.
 
-## Before you build
-
-Start the summary with a short plan:
-
-- Name the audience and describe the look a hired designer would give the site in one sentence, before choosing colors or fonts.
-- Match each section's format to its content, such as a sentence, list, table, timeline, photo, or grid, and say why. Reserve divided tables for at least four rows of label-value data and cards for items people need to compare side by side.
-- Do not copy layouts, section order, or components from earlier pages in the same conversation unless the brief asks for them.
-- Keep headlines consistent in voice but vary their structure, avoiding repeated formulas.
-- Use the current year. Do not invent people, credentials, counts, or quotes, and label placeholders clearly.
-
 ## Design rules
-
-- Use title case for titles, headings, buttons, and navigation (`Account Details`, `Save Changes`, `Get in Touch`). Do not use sentence case for those elements, ALL-CAPS labels (`ACCOUNT`), or mixed casing among peers. Capitalize major words and lowercase a, an, the, and, but, or, for, of, in, on, at, to, and by unless first or last. Use sentence case for body copy, descriptions, and helper text. Treat logos and brand wordmarks as brand choices.
-- Use high-DPI assets and rendering: prefer SVG, provide 2x or 3x raster variants with `srcset` and `image-set()`, and scale canvas for `devicePixelRatio`.
-- Use `01`, `02`, `03` numbering only when sequence or order carries meaning. Do not use it as decoration on unordered items.
 
 The design rules live in the ui-clutter-check skill, so the two skills never drift apart. Load that skill before you design, or read `../ui-clutter-check/SKILL.md` when working from this repo, and follow its checklist while you build. Its optional patterns are in `../ui-clutter-check/references/ui-patterns.md`.
 
 When the page is done, run ui-clutter-check on it as a final review pass, code-only checks included, and fix everything it flags before you return.
-
-After that review, verify that every fact on the page agrees with every other fact: names, prices, dates, weekdays, times, and descriptions.
 
 ## Output
 
