@@ -1,8 +1,7 @@
 ---
-name: |
-  website-design
-description: |
-  Use when designing or building a website from scratch, including storefronts, blogs, landing pages, marketing sites, product pages, dashboards, and multi-page sites. Clarify the website's purpose and choose an appropriate stack such as React with TypeScript, Astro, HTML/CSS, or JavaScript. Returns website code or a design plan that follows the user's UI rules.
+name: website-design
+description: Use when designing or building a website from scratch, including storefronts, blogs, landing pages, marketing sites, product pages, dashboards, and multi-page sites. Clarify the website's purpose and choose an appropriate stack such as React with TypeScript, Astro, HTML/CSS, or JavaScript. Returns website code or a design plan that follows the user's UI rules.
+compatibility: Works from a written brief. Can produce HTML/CSS/JavaScript, Astro, or React/TypeScript code. No dependencies.
 ---
 
 # Website Design
@@ -27,13 +26,7 @@ Use this skill to turn a written brief into a website from scratch. Support sing
 - Make the primary action or main content available immediately.
 - Keep complexity right-sized and load heavy features or assets only when needed.
 - Avoid display tracking so tight that adjacent letters merge or touch.
-
-## Editorial layouts
-
-- Use one consistent alignment column for titles, intros, media, body copy, and footers. Avoid mixing left-aligned and centered columns unless the layout intentionally requires it.
-- Crop illustrations intentionally. Keep shapes and lines inside the frame, and avoid stray lines or frames from different layouts.
-- Write natural copy. Avoid formulaic contrasts such as "not X, but Y" and generic taglines.
-- Use obviously fictional names and details for placeholder bylines and metadata.
+- Avoid default underlined text links. Use color, weight, or spacing to indicate links instead.
 
 For observed UI and formatting patterns, see `references/ui-patterns.md`. Treat them as options, not requirements.
 
