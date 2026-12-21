@@ -1,0 +1,50 @@
+{
+  "skill_name": "website-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a storefront from scratch with a product grid, product details, and a cart.",
+      "expected_output": "A concise design summary and website code using an appropriate stack, with sentence case UI copy, Lucide icons or no icons, system fonts, clear rows, and a visible primary action.",
+      "files": [],
+      "expectations": [
+        "The output includes a design summary and website code or files.",
+        "The output uses sentence case for UI labels and buttons.",
+        "The output avoids nested card clutter and unnecessary custom components."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Create a multi-page blog with Home, Articles, and About pages using Astro.",
+      "expected_output": "An Astro website structure with multiple pages, system fonts, standard components, and clear navigation.",
+      "files": [],
+      "expectations": [
+        "The output uses Astro for the blog.",
+        "The output includes Home, Articles, and About pages.",
+        "The output uses sentence case for navigation labels."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make a simple landing page with HTML, CSS, and JavaScript.",
+      "expected_output": "A lightweight static landing page with a clear call to action and no unnecessary framework.",
+      "files": [],
+      "expectations": [
+        "The output uses HTML, CSS, and JavaScript without adding a heavy framework.",
+        "The output includes a clear primary call to action.",
+        "The output avoids unnecessary webfonts and hand-drawn icons."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Create a blog essay page with a title, intro, hero illustration, byline, body text, and footer.",
+      "expected_output": "A single alignment column for all major elements, an intentionally cropped illustration, natural copy, and obviously fictional placeholder metadata.",
+      "files": [],
+      "expectations": [
+        "The output uses one consistent alignment column for titles, intros, media, body text, and footers.",
+        "The output crops the illustration intentionally without stray lines or shapes.",
+        "The output avoids formulaic not-X-but-Y copy and generic taglines.",
+        "The output uses obviously fictional placeholder names and metadata."
+      ]
+    }
+  ]
+}
