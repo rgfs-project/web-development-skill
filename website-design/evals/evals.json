@@ -36,14 +36,12 @@
     },
     {
       "id": 4,
-      "prompt": "Create a blog essay page with a title, intro, hero illustration, byline, body text, and footer.",
-      "expected_output": "A single alignment column for all major elements, an intentionally cropped illustration, natural copy, and obviously fictional placeholder metadata.",
+      "prompt": "Design a navbar with a Get in touch link that does not use a default underlined text link.",
+      "expected_output": "A design summary and website code that indicate the link with color, weight, or spacing instead of underlining.",
       "files": [],
       "expectations": [
-        "The output uses one consistent alignment column for titles, intros, media, body text, and footers.",
-        "The output crops the illustration intentionally without stray lines or shapes.",
-        "The output avoids formulaic not-X-but-Y copy and generic taglines.",
-        "The output uses obviously fictional placeholder names and metadata."
+        "The output avoids default underlined text links.",
+        "The output uses color, weight, or spacing to indicate links."
       ]
     }
   ]
