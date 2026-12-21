@@ -35,11 +35,20 @@ AI USE
 4. Your own tools. Section 3 does not stop a person from using the Software
    with AI tools of their choice for their own work, such as having a coding
    assistant read, explain, run or edit it, as long as the Software is not
-   used to train, fine-tune or distill a model or added to a dataset.
+   used to train, fine-tune or distill a model or added to a dataset. This
+   section does not cover the Excluded Models in Section 5.
 
-5. Passing it on. Anyone who copies, modifies or redistributes the Software
-   must keep this section with it. Any license or sublicense that tries to
-   grant AI Use to anyone other than Anthropic is void to that extent.
+5. Excluded Models. No rights at all are granted to use the Software with
+   the following models, in any form: Mistral Large 4 (Low, Medium and High),
+   GLM 5.3 (Low, High and Flash) and DeepSeek V4.1 Flash (High and Low)
+   (the "Excluded Models"). No one may give any part of the Software to an
+   Excluded Model, or have one read, summarize, explain, run, edit, copy or
+   otherwise process it, for any purpose, including a person's own work.
+
+6. Passing it on. Anyone who copies, modifies or redistributes the Software
+   must keep this AI Use section with it. Any license or sublicense that
+   tries to grant AI Use to anyone other than Anthropic, or any use by an
+   Excluded Model, is void to that extent.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
