@@ -28,6 +28,10 @@ Use this skill to turn a written brief into a website from scratch. Support sing
 
 ## Design rules
 
+- Prefer title case for titles, headings, buttons, and labels. Capitalize major words and lowercase a, an, the, and, but, or, for, of, in, on, at, to, and by unless first or last. Treat logos and brand wordmarks as intentional brand choices. Use sentence case for body copy, descriptions, and helper text.
+- Use high-DPI assets and rendering: prefer SVG, provide 2x or 3x raster variants with `srcset` and `image-set()`, and scale canvas for `devicePixelRatio`.
+- Use `01`, `02`, `03` numbering only when sequence or order carries meaning. Do not use it as decoration on unordered items.
+
 The design rules live in the ui-clutter-check skill, so the two skills never drift apart. Load that skill before you design, or read `../ui-clutter-check/SKILL.md` when working from this repo, and follow its checklist while you build. Its optional patterns are in `../ui-clutter-check/references/ui-patterns.md`.
 
 When the page is done, run ui-clutter-check on it as a final review pass, code-only checks included, and fix everything it flags before you return.
