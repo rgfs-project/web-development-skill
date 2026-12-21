@@ -1,0 +1,48 @@
+{
+  "skill_name": "ui-clutter-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Critique this UI description: A settings modal contains a sidebar and a content panel, with cards inside each panel. Navigation groups are labeled ACCOUNT and ADMINISTRATION, and the profile page has Profile, Account details, and Session headings.",
+      "expected_output": "A UI Clutter Checklist that flags nested containers, ALL-CAPS labels, and excessive subheaders, with concise fixes.",
+      "files": [],
+      "expectations": [
+        "The output flags nested containers.",
+        "The output flags ALL-CAPS labels.",
+        "The output flags excessive subheaders."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Review this chat metadata line: `macbook · ggml-org/LFM3-Omni-2B-GGUF:Q8_0`. What design issues do you see?",
+      "expected_output": "A UI Clutter Checklist that flags the punctuation or dot separator and recommends labeled lines or small chips instead.",
+      "files": [],
+      "expectations": [
+        "The output flags the middle-dot separator.",
+        "The output recommends labeled lines or small chips."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Give me a UI clutter checklist for this layout: `Device | Model | Quantization` displayed as one metadata row.",
+      "expected_output": "A UI Clutter Checklist that flags the pipe separator and recommends labeled lines, chips, or a thin divider.",
+      "files": [],
+      "expectations": [
+        "The output flags the pipe separator.",
+        "The output recommends labeled lines, chips, or a thin divider."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Critique this blog page description: It downloads several webfonts, loads a heavy editor on the initial route, and uses custom components for menus and selects. The main article text is already visible in the initial HTML.",
+      "expected_output": "A UI Clutter Checklist that flags unnecessary webfonts, custom components, and progressive loading without inventing a first-useful-interaction problem.",
+      "files": [],
+      "expectations": [
+        "The output flags unnecessary webfonts.",
+        "The output flags custom components.",
+        "The output flags progressive loading.",
+        "The output does not invent a first-useful-interaction problem."
+      ]
+    }
+  ]
+}
