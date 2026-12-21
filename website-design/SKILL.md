@@ -1,12 +1,22 @@
 ---
 name: website-design
-description: Use when designing or building a website from scratch, including storefronts, blogs, landing pages, marketing sites, product pages, dashboards, and multi-page sites. Clarify the website's purpose and choose an appropriate stack such as React with TypeScript, Astro, HTML/CSS, or JavaScript. Returns website code or a design plan that follows the user's UI rules.
-compatibility: Works from a written brief. Can produce HTML/CSS/JavaScript, Astro, or React/TypeScript code. No dependencies.
+description: Use when designing or building a website from scratch, including storefronts, blogs, landing pages, marketing sites, product pages, dashboards, and multi-page sites. Picks a stack (React with TypeScript, Astro, or HTML, CSS, and JavaScript), aims for a clear Apple-product-page look, follows the design rules in the ui-clutter-check skill, and runs that skill as a final review. Returns a short design summary and the website code.
+compatibility: Works from a written brief. Can produce HTML/CSS/JavaScript, Astro, or React/TypeScript code. Uses the ui-clutter-check skill for its design rules. No dependencies.
 ---
 
 # Website Design
 
 Use this skill to turn a written brief into a website from scratch. Support single-page and multi-page sites. Ask only for details that materially change the result: website type, purpose, content, brand, required pages, and stack preference. If the brief is clear, make reasonable choices and proceed.
+
+## Target look
+
+- Aim for the clarity of an Apple product page: one idea per section, confident type, and the product or content doing the talking.
+- Use real content and real images: the user's copy and photos where given, specific copy and clearly marked placeholders where not. No lorem ipsum or invented stats.
+- Use one accent color on a neutral base, saved for actions and the occasional highlight.
+- Give each section one clear focal point, such as a headline, an image, or a primary action.
+- Leave comfortable whitespace that groups content, without empty bands that split it apart.
+- Write specific copy that says what the thing is and does, in plain words.
+- Make one distinctive visual choice per page that fits the brand, such as a full-bleed color field, an oversized product photo, or an unusual layout. One, done well.
 
 ## Choose the stack
 
@@ -18,18 +28,10 @@ Use this skill to turn a written brief into a website from scratch. Support sing
 
 ## Design rules
 
-- Use Lucide icons for web projects. Do not hand-draw icons.
-- Use system fonts instead of downloading webfonts when possible.
-- Prefer sentence case for titles, headings, buttons, and labels. Capitalize the first word and proper nouns. Treat logos and brand wordmarks as intentional brand choices.
-- Avoid nested boxes or cards, ALL-CAPS labels, excessive subheaders, and punctuation or dot separators used as metadata.
-- Use consistent grids, clear rows, and intentional whitespace.
-- Make the primary action or main content available immediately.
-- Keep complexity right-sized and load heavy features or assets only when needed.
-- Avoid display tracking so tight that adjacent letters merge or touch.
-- Avoid default underlined text links. Use color, weight, or spacing to indicate links instead.
+The design rules live in the ui-clutter-check skill, so the two skills never drift apart. Load that skill before you design, or read `../ui-clutter-check/SKILL.md` when working from this repo, and follow its checklist while you build. Its optional patterns are in `../ui-clutter-check/references/ui-patterns.md`.
 
-For observed UI and formatting patterns, see `references/ui-patterns.md`. Treat them as options, not requirements.
+When the page is done, run ui-clutter-check on it as a final review pass, code-only checks included, and fix everything it flags before you return.
 
 ## Output
 
-Return a short design summary and the website code or files. Keep the summary concise: website type, chosen stack, page structure, and key design choices. Produce the smallest complete implementation that satisfies the brief.
+Return a short design summary, then the website code or files. The summary covers the website type, chosen stack, page structure, the page's one distinctive choice, and anything the final review pass caught and fixed. Produce the smallest complete implementation that satisfies the brief.

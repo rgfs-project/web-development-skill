@@ -4,44 +4,59 @@
     {
       "id": 1,
       "prompt": "Design a storefront from scratch with a product grid, product details, and a cart.",
-      "expected_output": "A concise design summary and website code using an appropriate stack, with sentence case UI copy, Lucide icons or no icons, system fonts, clear rows, and a visible primary action.",
+      "expected_output": "A concise design summary and website code using an appropriate stack, with title case headings and buttons, Lucide icons or no icons, system fonts, one accent color, and a visible primary action.",
       "files": [],
       "expectations": [
         "The output includes a design summary and website code or files.",
-        "The output uses sentence case for UI labels and buttons.",
+        "The output uses title case for headings and buttons, such as Add to Cart.",
+        "The output uses one accent color.",
         "The output avoids nested card clutter and unnecessary custom components."
       ]
     },
     {
       "id": 2,
       "prompt": "Create a multi-page blog with Home, Articles, and About pages using Astro.",
-      "expected_output": "An Astro website structure with multiple pages, system fonts, standard components, and clear navigation.",
+      "expected_output": "An Astro website structure with multiple pages, system fonts, standard components, title case navigation, and readable body text.",
       "files": [],
       "expectations": [
         "The output uses Astro for the blog.",
         "The output includes Home, Articles, and About pages.",
-        "The output uses sentence case for navigation labels."
+        "The output uses title case for navigation labels.",
+        "The output limits body text to about 45 to 75 characters per line with line-height between 1.5 and 1.7."
       ]
     },
     {
       "id": 3,
       "prompt": "Make a simple landing page with HTML, CSS, and JavaScript.",
-      "expected_output": "A lightweight static landing page with a clear call to action and no unnecessary framework.",
+      "expected_output": "A lightweight static landing page with a clear call to action, one distinctive visual choice, and no unnecessary framework.",
       "files": [],
       "expectations": [
         "The output uses HTML, CSS, and JavaScript without adding a heavy framework.",
         "The output includes a clear primary call to action.",
-        "The output avoids unnecessary webfonts and hand-drawn icons."
+        "The output avoids unnecessary webfonts and hand-drawn icons.",
+        "The design summary names the page's one distinctive visual choice."
       ]
     },
     {
       "id": 4,
-      "prompt": "Design a navbar with a Get in touch link that does not use a default underlined text link.",
+      "prompt": "Design a navbar with a Get in Touch link that does not use a default underlined text link.",
       "expected_output": "A design summary and website code that indicate the link with color, weight, or spacing instead of underlining.",
       "files": [],
       "expectations": [
         "The output avoids default underlined text links.",
         "The output uses color, weight, or spacing to indicate links."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Build a product page for the Aeris Alpine 850, a down jacket with 850-fill goose down, in three colors, for $320.",
+      "expected_output": "A design summary and website code for an Apple-like product page, with one focal point per section, consistent product facts, and a note of what the final ui-clutter-check pass caught.",
+      "files": [],
+      "expectations": [
+        "The output uses the name Alpine 850, 850-fill, and $320 consistently everywhere on the page.",
+        "Each section has one clear focal point.",
+        "The output does not invent customer stats or testimonials presented as real.",
+        "The design summary reports the result of a final ui-clutter-check review pass."
       ]
     }
   ]
