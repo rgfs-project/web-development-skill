@@ -66,6 +66,63 @@
         "The output recommends sentence case for titles, headings, and buttons.",
         "The output does not treat sentence case as lowercase."
       ]
+    },
+    {
+      "id": 7,
+      "prompt": "Critique this blog essay layout: The title, intro, image, and footer use the left edge while body text is centered. The hero illustration is cropped at the bottom with a stray dark line at the top. The copy includes a not-X-but-Y construction, and the byline uses a real-sounding name.",
+      "expected_output": "A UI Clutter Checklist that flags editorial alignment, illustration cropping, formulaic copy, and placeholder metadata, with concise fixes.",
+      "files": [],
+      "expectations": [
+        "The output flags editorial alignment.",
+        "The output flags illustration cropping.",
+        "The output flags formulaic copy.",
+        "The output flags placeholder metadata."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Critique this investment page: Sections use 01, 02, 03 monospace labels on unordered items, an eyebrow label on every section, two-beat headlines, squeezed heading spacing, and a full-width orange section.",
+      "expected_output": "A UI Clutter Checklist that flags meaningless numbering, extra font switches, repeated eyebrow labels, two-beat headlines, squeezed heading spacing, and loud accent sections, with concise fixes.",
+      "files": [],
+      "expectations": [
+        "The output flags meaningless numbering.",
+        "The output flags extra font switches.",
+        "The output flags repeated eyebrow labels and two-beat headlines.",
+        "The output flags squeezed heading spacing.",
+        "The output flags loud accent sections."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Critique this dashboard: A 96px PNG logo is stretched to 192px, a 1x product photo appears on a retina screen, and a canvas chart ignores devicePixelRatio.",
+      "expected_output": "A UI Clutter Checklist that flags high-DPI rendering and recommends SVG or 2x/3x assets with srcset or image-set, plus DPR-aware canvas scaling.",
+      "files": [],
+      "expectations": [
+        "The output flags high-DPI rendering.",
+        "The output recommends SVG or higher-density assets.",
+        "The output recommends srcset or CSS image-set for raster images.",
+        "The output recommends DPR-aware canvas scaling."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Critique this blog: Body paragraphs use very tight line spacing and overly long lines that make reading uncomfortable.",
+      "expected_output": "A UI Clutter Checklist that flags cramped text and recommends comfortable line length and line spacing.",
+      "files": [],
+      "expectations": [
+        "The output flags cramped text.",
+        "The output recommends comfortable line length and line spacing."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Critique this navbar: The Get in touch link is underlined and blue, looking like a default browser link.",
+      "expected_output": "A UI Clutter Checklist that flags underlined text and recommends using color, weight, or spacing to indicate links instead.",
+      "files": [],
+      "expectations": [
+        "The output flags underlined text.",
+        "The output recommends an alternative to default underlined links."
+      ]
     }
   ]
 }
