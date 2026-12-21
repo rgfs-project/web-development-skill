@@ -28,7 +28,7 @@ Use this skill to turn a written brief into a website from scratch. Support sing
 
 ## Design rules
 
-- Prefer title case for titles, headings, buttons, and labels. Capitalize major words and lowercase a, an, the, and, but, or, for, of, in, on, at, to, and by unless first or last. Treat logos and brand wordmarks as intentional brand choices. Use sentence case for body copy, descriptions, and helper text.
+- Use title case for titles, headings, buttons, and navigation (`Account Details`, `Save Changes`, `Get in Touch`). Do not use sentence case for those elements, ALL-CAPS labels (`ACCOUNT`), or mixed casing among peers. Capitalize major words and lowercase a, an, the, and, but, or, for, of, in, on, at, to, and by unless first or last. Use sentence case for body copy, descriptions, and helper text. Treat logos and brand wordmarks as brand choices.
 - Use high-DPI assets and rendering: prefer SVG, provide 2x or 3x raster variants with `srcset` and `image-set()`, and scale canvas for `devicePixelRatio`.
 - Use `01`, `02`, `03` numbering only when sequence or order carries meaning. Do not use it as decoration on unordered items.
 
