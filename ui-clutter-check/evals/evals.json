@@ -4,11 +4,11 @@
     {
       "id": 1,
       "prompt": "Critique this UI description: A settings modal contains a sidebar and a content panel, with cards inside each panel. Navigation groups are labeled ACCOUNT and ADMINISTRATION, and the profile page has Profile, Account details, and Session headings.",
-      "expected_output": "A UI Clutter Checklist that flags nested containers, ALL-CAPS labels, and excessive subheaders, with concise fixes.",
+      "expected_output": "A UI Clutter Checklist that flags nested containers, inconsistent capitalization, and excessive subheaders, with concise fixes.",
       "files": [],
       "expectations": [
         "The output flags nested containers.",
-        "The output flags ALL-CAPS labels.",
+        "The output flags inconsistent capitalization.",
         "The output flags excessive subheaders."
       ]
     },
@@ -42,6 +42,29 @@
         "The output flags custom components.",
         "The output flags progressive loading.",
         "The output does not invent a first-useful-interaction problem."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Critique this layout description: The page has inconsistent column widths, FAQ items without clear row alignment, and large empty areas that make sections feel disconnected.",
+      "expected_output": "A UI Clutter Checklist that flags grid and alignment, row structure, and dead space.",
+      "files": [],
+      "expectations": [
+        "The output flags grid and alignment.",
+        "The output flags row structure.",
+        "The output flags dead space."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Critique this hero: The headline uses title case and has very tight letter spacing, so `rm` in Warmth almost merges and `ig` in weight touches. The buttons also use title case.",
+      "expected_output": "A UI Clutter Checklist that flags tight display tracking and inconsistent capitalization, recommending sentence case for titles, headings, and buttons.",
+      "files": [],
+      "expectations": [
+        "The output flags tight display tracking.",
+        "The output flags inconsistent capitalization.",
+        "The output recommends sentence case for titles, headings, and buttons.",
+        "The output does not treat sentence case as lowercase."
       ]
     }
   ]
