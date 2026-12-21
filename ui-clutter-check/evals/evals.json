@@ -15,13 +15,13 @@
     },
     {
       "id": 2,
-      "prompt": "Review this chat screen: the header shows `Laptop · Q8_0` under the chat title, and every message footer shows `Laptop · LFM3-Omni-2B · Q8_0 · 4,096 ctx · 38 tok/s · 1.2s`. What design issues do you see?",
+      "prompt": "Review this chat screen: the header shows `MacBook · Q8_0` under the chat title, and every message footer shows `MacBook · LFM3-Omni-2B · Q8_0 · 4,096 ctx · 38 tok/s · 1.2s`. What design issues do you see?",
       "expected_output": "A UI Clutter Checklist that flags the dense separator run in the message footers and leaves the single short pair in the header alone.",
       "files": [],
       "expectations": [
         "The output flags the message footer under separators.",
         "The output recommends labeled lines, a small chip, or a thin divider for the footer metadata.",
-        "The output does not flag the single `Laptop · Q8_0` pair in the header."
+        "The output does not flag the single `MacBook · Q8_0` pair in the header."
       ]
     },
     {
