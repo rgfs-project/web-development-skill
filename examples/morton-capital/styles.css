@@ -1,0 +1,248 @@
+:root {
+  --bg: #fcfcfa;
+  --ink: #161616;
+  --muted: #6e6e6a;
+  --hairline: #e6e5e0;
+  --serif: ui-serif, Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: min(100% - clamp(40px, 8vw, 96px), 1040px);
+  margin-inline: auto;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+/* Header */
+
+.site-header .container {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-block: 26px;
+}
+
+.wordmark {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav a {
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--ink);
+}
+
+/* Hero */
+
+.hero {
+  padding-block: clamp(32px, 5vw, 56px) clamp(56px, 8vw, 88px);
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 6.4vw, 4.9rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  max-width: 20ch;
+  margin: 0 0 28px;
+}
+
+.lede {
+  font-size: 1.25rem;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 36em;
+  margin: 0 0 clamp(48px, 7vw, 72px);
+}
+
+.facts {
+  margin: 0;
+}
+
+.fact {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.fact:first-child {
+  border-top: 1px solid var(--hairline);
+}
+
+.fact dt {
+  color: var(--muted);
+}
+
+.fact dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Sections */
+
+main section:not(.hero) {
+  border-top: 1px solid var(--hairline);
+  padding-block: clamp(48px, 7vw, 80px);
+}
+
+.section-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.section-note {
+  color: var(--muted);
+  margin: 0 0 36px;
+}
+
+/* Portfolio */
+
+.portfolio-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px 40px;
+}
+
+.portfolio-grid li {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+}
+
+/* Partners */
+
+.partner {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 4px 40px;
+  padding-block: 22px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.partner:first-of-type {
+  border-top: 1px solid var(--hairline);
+}
+
+.partner h3 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.partner p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Contact */
+
+.contact-line {
+  color: var(--muted);
+  margin: 0 0 28px;
+}
+
+.email-link {
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--hairline);
+  text-underline-offset: 8px;
+}
+
+.email-link:hover {
+  text-decoration-color: var(--ink);
+}
+
+.email-link svg {
+  width: 0.68em;
+  height: 0.68em;
+  margin-left: 0.15em;
+  transition: transform 0.15s ease;
+}
+
+.email-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+address {
+  font-style: normal;
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-top: 44px;
+  line-height: 1.6;
+}
+
+/* Footer */
+
+.site-footer {
+  border-top: 1px solid var(--hairline);
+  padding-block: 26px;
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Small screens */
+
+@media (max-width: 640px) {
+  .fact,
+  .partner {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
