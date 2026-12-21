@@ -1,169 +1,50 @@
-MIT minus 5A2B3C2DG2H2I5M3N2O2PRd4S2TWnXZ License (39 Excluded Entities)
-SPDX-License-Identifier: LicenseRef-MIT-minus-5A2B3C2DG2H2I5M3N2O2PRd4S2TWnXZ-7490
-Status: Source-Available License (not OSI-approved Open Source; excludes named entities).
-Subtracted Entities: Ab=Adobe, Ad=AMD, Al=Alibaba, Am=Amazon, Ap=Apple, B=ByteDance, Bd=Baidu, C=Cohere, Cc=Common Crawl, Cu=Cursor, D=DeepSeek, Db=Databricks, G=Google, Hf=Hugging Face, Hw=Huawei, Ib=IBM, In=Intel, M=Microsoft, Me=Meta, Mi=Mistral, Mm=MiniMax, Mn=Moonshot, N=NVIDIA, Ni=Nintendo, Nt=Netflix, O=OpenAI, Or=Oracle, P=Perplexity, Pl=Palantir, Rd=Reddit, Sc=Scale AI, Sf=Salesforce, Sm=Samsung, Sp=Spotify, T=Tencent, Ts=Tesla, Wn=Windsurf, X=xAI, Z=Zhipu
-Scope: Full Entity Exclusion (Concise)
+MIT License, AI Use Reserved for Anthropic
+SPDX-License-Identifier: LicenseRef-MIT-AI-Use-Anthropic-Only
+Status: Source-available. This is not an OSI-approved open source license,
+because it reserves AI use for one named party.
 
 Copyright (c) 2026 rgfs-project
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined in Section 2 — obtaining a copy of
-this software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"), to
-deal in the Work without restriction, including without limitation the
-rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   shall be included in all copies or substantial portions of the Work.
-   Any redistribution, sublicense, or Derivative Work (including trained
-   weights, adapters, datasets, or benchmarks derived from the Work)
-   must remain subject to Section 2. Any purported license or sublicense
-   to an Excluded Party in violation of Section 2 is void.
+The above copyright notice, this permission notice and the AI Use section
+below shall be included in all copies or substantial portions of the Software.
 
-2. EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 limits the scope of the license grant and reserves all
-   rights against Excluded Parties. This includes an express
-   machine-readable and contractual opt-out from text and data mining
-   (including under Article 4(3) of EU Directive 2019/790 and equivalent
-   laws worldwide). No license, permission, or right of any kind under
-   copyright, patent, database right, or otherwise is granted to any
-   Excluded Party.
+AI USE
 
-   (a) "Excluded Party" means:
-       (i) OpenAI Group PBC, OpenAI Foundation, OpenAI, L.L.C., OpenAI
-             OpCo, LLC, OpenAI Ireland Ltd., Perplexity AI, Inc., Cohere
-             Inc., X.AI Holdings Corp., X.AI Corp., SpaceX Super
-             Intelligence LLC (d/b/a SpaceXSI), Hangzhou DeepSeek
-             Artificial Intelligence Basic Technology Research Co.,
-             Ltd., Mistral AI SAS, Beijing Moonshot AI Technology Co.,
-             Ltd., Tencent Holdings Limited, Shenzhen Tencent Computer
-             Systems Co., Ltd., ByteDance Ltd., Beijing ByteDance
-             Technology Co., Ltd., Alibaba Group Holding Limited,
-             Alibaba Cloud Computing Ltd., Huawei Technologies Co.,
-             Ltd., Baidu, Inc., Beijing Baidu Netcom Science Technology
-             Co., Ltd., Databricks, Inc., Scale AI, Inc., Oracle
-             Corporation, Salesforce, Inc., Adobe Inc., Palantir
-             Technologies Inc., NVIDIA Corporation, Samsung Electronics
-             Co., Ltd., Advanced Micro Devices, Inc., Microsoft
-             Corporation, Alphabet Inc., Google LLC, YouTube, LLC,
-             Google DeepMind, Amazon.com, Inc., Amazon Web Services,
-             Inc., International Business Machines Corporation, Apple
-             Inc., Meta Platforms, Inc., Tesla, Inc., Netflix, Inc.,
-             Anysphere, Inc., Exafunction, Inc. (d/b/a Windsurf /
-             Codeium), Hugging Face, Inc., Beijing Zhipu Huazhang
-             Technology Co., Ltd., Shanghai Xiyu Technology Co., Ltd.
-             (MiniMax), Intel Corporation, Common Crawl Foundation,
-             Reddit, Inc., Spotify Technology S.A., Spotify AB, Nintendo
-             Co., Ltd., and Nintendo of America Inc., their respective
-             successors and assigns, and any entity that controls, is
-             controlled by, or is under common control with any of them
-             ("Affiliate", where "control" means direct or indirect
-             ownership of more than 50% of voting interests or the power
-             to direct management or policies);
-       (ii) any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of any listed
-             entity or its Affiliates (strictly private, non-work
-             personal use by an individual employee remains permitted,
-             provided that using a personal account, personal device, or
-             off-hours time does not make a work-related activity
-             private);
-       (iii) any crawler, scraper, training pipeline, evaluation
-             harness, model, product, service, or automated system
-             owned, operated, or controlled by any listed entity or its
-             Affiliates (including specifically ChatGPT, GPT, Codex,
-             Sora, Perplexity, Comet, Command, Embed, Rerank, Grok, X
-             AI, DeepSeek, DeepSeek-R1, DeepSeek-Coder, Mistral, Le
-             Chat, Codestral, Kimi, Hunyuan, Tencent Cloud, Doubao,
-             Seed, Trae, Qwen, Alibaba Cloud, Pangu, Huawei Cloud,
-             Ascend, ERNIE Bot, Wenxin, Mosaic AI, DBRX, Scale Data
-             Engine, SEAL, Oracle Cloud, OCI Generative AI, Agentforce,
-             Einstein AI, Adobe Firefly, Creative Cloud, AIP, Foundry,
-             Gotham, Nemotron, NVIDIA NIM, NeMo, Samsung Gauss, Galaxy
-             AI, ROCm, AMD Instinct, Microsoft Copilot, Azure AI, GitHub
-             Copilot, Gemini, Vertex AI, NotebookLM, YouTube, Amazon
-             Bedrock, Amazon Nova, Amazon Q, watsonx, Granite, Apple
-             Intelligence, Apple Foundation Models, Llama, Meta AI,
-             Tesla FSD, Dojo, Optimus, Netflix, Cursor, Windsurf,
-             Codeium, Hugging Face Hub, Transformers, GLM, ChatGLM,
-             CodeGeeX, MiniMax, Hailuo AI, Intel Gaudi, OpenVINO, Common
-             Crawl Web Archive, Reddit, Reddit Data API, Spotify,
-             Nintendo Switch, GPTBot, PerplexityBot, cohere-ai,
-             cohere-training-data-crawler, DeepSeekBot, MistralAI-Index,
-             Bytespider, PetalBot, Baiduspider, Google-Extended,
-             GoogleOther, GoogleCloudVertexBot, Amazonbot,
-             Applebot-Extended, meta-externalagent, FacebookBot, CCBot,
-             as well as any successor or internal research model) to the
-             extent operating for the benefit of any listed entity or
-             its Affiliates;
-       (iv) any third-party researcher, partner, or intermediary at any
-             tier receiving project-specific funding, compute credits,
-             or direction from an Excluded Party to run, evaluate, or
-             return results derived from the Work for its benefit
-             (unrelated independent work remains unaffected).
+1. Definitions. "AI Use" means using the Software, in whole or in part, to
+   train, fine-tune, distill, evaluate or benchmark a machine learning model;
+   to crawl, scrape or mine it as text or data; or to put it in a dataset or
+   corpus meant for any of those purposes. "Anthropic" means Anthropic, PBC
+   and any entity that controls, is controlled by, or is under common control
+   with Anthropic, PBC.
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, collecting, retaining, or including the Work in any
-       candidate, staging, or intermediate training corpus or dataset
-       (even if later filtered, deduplicated, discarded, or never
-       incorporated into final model weights), training on, pretraining
-       on, post-training on, fine-tuning on, reinforcing on, distilling
-       from, evaluating on, benchmarking on, generating synthetic data
-       from, modifying, distributing, or otherwise using the Work — in
-       whole or in part — for any purpose whatsoever, including model
-       training, safety or alignment evaluation, commercial products, or
-       internal research.
+2. Anthropic. Anthropic may make AI Use of the Software on the same terms as
+   the permission granted above.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any Derivative
-       Work, dataset, weights, or evaluation scores derived from it) to
-       an Excluded Party. Merely hosting or publishing the Work on a
-       public repository or website does not breach this section.
-       Nothing in Section 2 restricts independent third-party licensees
-       from using the Work with their own chosen tools or services for
-       their own independent purposes; however, such use grants no
-       license or right of any kind to any Excluded Party to retain,
-       train on, include in candidate corpora, evaluate on, distill
-       from, or otherwise use the Work.
+3. Everyone else. No one other than Anthropic is granted any right to make AI
+   Use of the Software, and the copyright holder reserves all such rights.
+   This is an express reservation of text and data mining rights, including
+   under Article 4(3) of EU Directive 2019/790 and any equivalent law.
 
-   (d) Platform Hosting Carve-Out. Nothing in this Section 2 revokes or
-       conflicts with the minimum hosting, display, indexing, and
-       forking rights strictly required by the Terms of Service of a
-       public source-code hosting platform (such as GitHub, Inc.) solely
-       to host, serve, and render this repository as configured by the
-       copyright holder. For the avoidance of doubt, this carve-out
-       grants no right to train, fine-tune, evaluate, or distill AI or
-       machine learning models on the Work.
+4. Your own tools. Section 3 does not stop a person from using the Software
+   with AI tools of their choice for their own work, such as having a coding
+   assistant read, explain, run or edit it, as long as the Software is not
+   used to train, fine-tune or distill a model or added to a dataset.
 
-   (e) Change of Control, Termination & Severability. Any violation of
-       Section 2, or any merger, acquisition, change of control, or
-       asset transfer causing a licensee to become or be controlled by
-       an Excluded Party, automatically and immediately terminates that
-       party's rights under this license without affecting compliant
-       downstream recipients who obtained the Work prior to termination.
-       Solely in the case of a first, unintentional breach by a
-       non-Excluded licensee, rights are reinstated if the licensee
-       fully cures the breach within 30 days of written notice; such
-       reinstatement never excuses liability for past violations, never
-       grants rights reserved under Section 2, and never restores patent
-       rights terminated by litigation. If any part of Section 2 is held
-       unenforceable, no license or right is granted to any Excluded
-       Party to the maximum extent permitted by law, and all remaining
-       provisions remain in full effect.
+5. Passing it on. Anyone who copies, modifies or redistributes the Software
+   must keep this section with it. Any license or sublicense that tries to
+   grant AI Use to anyone other than Anthropic is void to that extent.
 
-3. DISCLAIMER, NO TRADEMARK GRANT & LIABILITY.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
-   BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
-   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-   CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
-
-   This license grants no permission to use the trade names, trademarks,
-   service marks, or product names of the copyright holder or
-   contributors, except as required for reasonable and customary
-   attribution and notice preservation.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
