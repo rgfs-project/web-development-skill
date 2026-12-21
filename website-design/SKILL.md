@@ -1,6 +1,6 @@
 ---
 name: website-design
-description: Use when designing or building a website from scratch, including storefronts, blogs, landing pages, marketing sites, product pages, dashboards, and multi-page sites. Picks a stack (React with TypeScript, Astro, or HTML, CSS, and JavaScript), aims for a clear Apple-product-page look, follows the design rules in the ui-clutter-check skill, and runs that skill as a final review. Returns a short design summary and the website code.
+description: Use when designing or building a website from scratch, including storefronts, blogs, landing pages, marketing sites, product pages, dashboards, and multi-page sites. Picks a stack (React with TypeScript, Astro, or HTML, CSS, and JavaScript), fits the look to the subject and its audience, follows the design rules in the ui-clutter-check skill, and runs that skill as a final review. Returns a short design summary and the website code.
 compatibility: Works from a written brief. Can produce HTML/CSS/JavaScript, Astro, or React/TypeScript code. Uses the ui-clutter-check skill for its design rules. No dependencies.
 ---
 
@@ -10,13 +10,14 @@ Use this skill to turn a written brief into a website from scratch. Support sing
 
 ## Target look
 
-- Aim for the clarity of an Apple product page: one idea per section, confident type, and the product or content doing the talking.
+- Let the subject and its audience set the look. A noodle shop, a locksmith, and a developer docs site should not come out as the same page: choose type, color, density, and imagery for who will use the site and why. Don't default to a minimal off-white product page. The rules in this skill are about clarity, and they apply to every look.
+- Keep one idea per section and let the product or content do the talking.
 - Use real content and real images: the user's copy and photos where given, specific copy and clearly marked placeholders where not. No lorem ipsum or invented stats.
-- Use one accent color on a neutral base, saved for actions and the occasional highlight.
+- Pick a deliberate palette that fits the brand, quiet or bold, and keep one color for actions so they always stand out.
 - Give each section one clear focal point, such as a headline, an image, or a primary action.
-- Leave comfortable whitespace that groups content, without empty bands that split it apart.
+- Match density to the content: roomy for a story, tighter for a menu, catalog, or dashboard people scan. Let whitespace group content, without empty bands that split it apart.
 - Write specific copy that says what the thing is and does, in plain words.
-- Make one distinctive visual choice per page that fits the brand, such as a full-bleed color field, an oversized product photo, or an unusual layout. One, done well.
+- Make one distinctive visual choice per page that fits the brand, such as a strong color palette, illustration or texture, an oversized photo, a typeface with character, or an unusual layout. One, done well.
 
 ## Choose the stack
 

@@ -50,7 +50,7 @@
     {
       "id": 5,
       "prompt": "Build a product page for the Aeris Alpine 850, a down jacket with 850-fill goose down, in three colors, for $320.",
-      "expected_output": "A design summary and website code for an Apple-like product page, with one focal point per section, consistent product facts, and a note of what the final ui-clutter-check pass caught.",
+      "expected_output": "A design summary and website code for a product page whose look fits an outdoor jacket brand, with one focal point per section, consistent product facts, and a note of what the final ui-clutter-check pass caught.",
       "files": [],
       "expectations": [
         "The output uses the name Alpine 850, 850-fill, and $320 consistently everywhere on the page.",
